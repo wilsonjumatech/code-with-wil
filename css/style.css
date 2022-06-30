@@ -744,8 +744,10 @@ progress[value]::-webkit-progress-value {
   border: 2px solid;
   border-image-slice: 1;
   border-image-source: linear-gradient(#7719ec, #4e1ea7);
-  color: #ffd737;
   padding: 10px 20px;
+}
+.page7-footer .footer-header #let a {
+  color: #ffd737;
 }
 @media all and (max-width: 768px) {
   .page7-footer .footer-header #let {
