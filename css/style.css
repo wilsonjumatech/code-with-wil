@@ -26,7 +26,6 @@ img {
   max-width: 100%;
 }
 .page1 {
-  position: relative;
   padding: 50px 0 0 0;
   text-align: center;
   color: white;
@@ -162,7 +161,7 @@ audio {
 .navbar {
   position: -webkit-sticky; /* Safari */
   position: sticky;
-  top: 0;
+  top: 0px;
   background: linear-gradient(#7719ec, #4e1ea7);
   height: 10vh;
   width: 100vw;
@@ -419,6 +418,12 @@ progress[value]::-webkit-progress-value {
   font-weight: 600;
   margin-top: 15px;
   letter-spacing: 1px;
+}
+@media all and (max-width: 768px) {
+  #moreabt-p1 {
+    font-size: 9px;
+    font-weight: 300;
+  }
 }
 .moreabt-audio-box {
   width: 100vw;
