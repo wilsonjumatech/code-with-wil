@@ -773,7 +773,7 @@ progress[value]::-webkit-progress-value {
   display: flex;
   gap: 15px;
 }
-#contact-icons #icon-ellipse {
+#contact-icons #icon-ellipse a {
   background-color: white;
   border-radius: 50%;
   width: 40px;
