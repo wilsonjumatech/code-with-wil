@@ -173,7 +173,10 @@ audio {
   position: fixed;
   top: 0;
 }
-
+#navbar.fixed {
+  position: fixed;
+  bottom: 0;
+}
 @media all and (max-width: 768px) {
   #navbar {
     position: fixed;

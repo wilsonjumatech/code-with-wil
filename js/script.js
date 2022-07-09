@@ -27,11 +27,10 @@ window.addEventListener("scroll", (e) => {
 });
 
 // Create a media condition that targets viewports at least 768px wide
-const mediaQuery = window.matchMedia("(max-width: 768px)");
+const mediaQuery = window.matchMedia("(min-width: 768px)");
 window.addEventListener("scroll", (e) => {
-  let scrollPos = window.scrollY;
-  if (scrollPos > mediaQuery) {
-    navbar.style.position = "fixed";
-    navbar.style.bottom = 0;
+  let scrollPos = mediaQuery.matches && window.screenY;
+  if (scrollPos > navPos) {
+    navbar.classList.add("fixed");
   }
 });
