@@ -159,10 +159,8 @@ audio {
     height: 40px;
   }
 }
-.navbar {
-  position: -webkit-sticky; /* Safari */
-  position: sticky;
-  top: 0px;
+#navbar {
+  position: relative;
   background: linear-gradient(#7719ec, #4e1ea7);
   height: 10vh;
   width: 100vw;
@@ -171,8 +169,15 @@ audio {
   align-items: center;
   padding: 10px 20px;
 }
+#navbar.sticky {
+  position: fixed;
+  top: 0;
+}
+
 @media all and (max-width: 768px) {
-  .navbar {
+  #navbar {
+    position: fixed;
+    bottom: 0px;
   }
 }
 .red-hat-1 {
