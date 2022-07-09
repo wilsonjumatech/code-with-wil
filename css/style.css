@@ -8,6 +8,7 @@
   list-style-type: none;
   scroll-behavior: smooth;
   font-family: "Zilla Slab", serif;
+  min-height: 0px;
 }
 a {
   text-decoration: none;
