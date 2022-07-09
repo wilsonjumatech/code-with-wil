@@ -173,16 +173,7 @@ audio {
   position: fixed;
   top: 0;
 }
-#navbar.fixed {
-  position: fixed;
-  bottom: 0;
-}
-@media all and (max-width: 768px) {
-  #navbar {
-    position: fixed;
-    bottom: 0px;
-  }
-}
+
 .red-hat-1 {
   border-radius: 50%;
   width: 55px;
@@ -204,7 +195,7 @@ audio {
 @media all and (max-width: 768px) {
   .red-hat-1 {
     position: fixed;
-    top: 15px;
+    bottom: 15px;
     left: 10px;
     width: 40px;
     height: 40px;
@@ -239,7 +230,7 @@ audio {
 @media all and (max-width: 768px) {
   .dark-mode {
     position: fixed;
-    top: 20px;
+    bottom: 20px;
     right: 10px;
     width: 30px;
     height: 30px;
