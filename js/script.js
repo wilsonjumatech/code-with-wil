@@ -25,3 +25,13 @@ window.addEventListener("scroll", (e) => {
     header.classList.remove("navbarOffsetMargin");
   }
 });
+
+// Create a media condition that targets viewports at least 768px wide
+const mediaQuery = window.matchMedia("(max-width: 768px)");
+window.addEventListener("scroll", (e) => {
+  let scrollPos = window.scrollY;
+  if (scrollPos > mediaQuery) {
+    navbar.style.position = "fixed";
+    navbar.style.bottom = 0;
+  }
+});
