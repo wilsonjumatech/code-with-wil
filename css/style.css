@@ -229,6 +229,7 @@ audio {
 }
 @media all and (max-width: 768px) {
   .dark-mode {
+    display: none;
     position: fixed;
     bottom: 20px;
     right: 10px;
