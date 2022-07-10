@@ -262,7 +262,7 @@ audio {
   display: flex;
   gap: 10px;
 }
-#nav-menu-icons #icon-nav .fa {
+#nav-menu-icons #icon-nav a .fa {
   color: white;
 }
 @media all and (min-width: 768px) {
