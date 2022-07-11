@@ -1,3 +1,6 @@
+* {
+  list-style-type: disc;
+}
 .page1 {
   padding: 0;
 }
@@ -7,5 +10,13 @@
   margin-top: 20px;
 }
 h1 {
-  color: #4e1ea7;
+  color: #7719ec;
+}
+.container ul {
+  margin: 0;
+  padding: 0;
+}
+.container ul li {
+  font-size: 20px;
+  color: rgb(46, 46, 46);
 }
