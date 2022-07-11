@@ -1,4 +1,6 @@
 .container {
   margin: auto;
   width: 80%;
+  margin-top: 20px;
+  color: #4e1ea7;
 }
