@@ -5,7 +5,6 @@ Front End Web Dev
 Graphic Designer Specialized in Poster & Flyer Design with Adobe Photoshop
 In general Product Designer
 Video Editor
-Typing speed
 Certification
 About Me
 Sample Websites | Portfolio
@@ -15,7 +14,6 @@ LINKS
 Twitter
 Linked In
 Codepen
-sms
 whatsapp
 dribble
 gmail
