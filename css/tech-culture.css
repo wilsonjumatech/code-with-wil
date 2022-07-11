@@ -1,6 +1,11 @@
+.page1 {
+  padding: 0;
+}
 .container {
   margin: auto;
   width: 80%;
   margin-top: 20px;
+}
+h1 {
   color: #4e1ea7;
 }
