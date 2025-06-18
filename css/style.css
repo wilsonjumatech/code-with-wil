@@ -122,7 +122,20 @@ img {
   }
 }
 #img-programmer {
-  width: 450px;
+  width: 50%;
+  z-index: -1;
+}
+
+@media screen and (max-width: 768px) {
+  #img-programmer {
+    width: 60%;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  #img-programmer {
+    width: 100%;
+  }
 }
 .wil-hat {
   border-radius: 50%;
@@ -473,7 +486,18 @@ progress[value]::-webkit-progress-value {
   text-align: center;
   padding: 20px 30px;
 }
+.moreabt-boxes .box3 {
+  border-radius: 30px 15px;
+  width: 25vw;
+  height: 20px;
+  background: rgba(58, 58, 58, 0.781);
+  height: fit-content;
+  color: white;
+  text-align: center;
+  padding: 20px 30px;
+}
 @media all and (max-width: 768px) {
+  .moreabt-boxes .box3,
   .moreabt-boxes .box2,
   .moreabt-boxes .box1 {
     width: 300px;
@@ -555,7 +579,6 @@ progress[value]::-webkit-progress-value {
 }
 @media all and (max-width: 768px) {
   .page4-boxes #box1 {
-    border: none;
     border-bottom: 1px solid #6b6b6b;
     border-radius: 0;
   }
@@ -572,11 +595,25 @@ progress[value]::-webkit-progress-value {
 }
 @media all and (max-width: 768px) {
   .page4-boxes #box2 {
-    border: none;
     border-bottom: 1px solid #6b6b6b;
   }
 }
 .page4-boxes #box3 {
+  width: 27vw;
+  border-radius: 0;
+  border-right: 1px solid #dbdbdb;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 25px 40px;
+  text-align: center;
+}
+@media all and (max-width: 768px) {
+  .page4-boxes #box3 {
+    border-bottom: 1px solid #6b6b6b;
+  }
+}
+.page4-boxes #box4 {
   width: 27vw;
   border-radius: 0 10px 10px 0;
   display: flex;
@@ -588,7 +625,8 @@ progress[value]::-webkit-progress-value {
 @media all and (max-width: 768px) {
   .page4-boxes #box1,
   .page4-boxes #box2,
-  .page4-boxes #box3 {
+  .page4-boxes #box3,
+  .page4-boxes #box4 {
     width: 100%;
   }
 }
